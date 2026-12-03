@@ -6,13 +6,13 @@ output:
   html_document: default
 ---
 
-# La simbólico excepcionalidad uruguaya
+# La simbólica excepcionalidad uruguaya
 
-La excepcionalidad uruguaya puede estudiarse no solamente como una representación colectiva de la nación, sino como un mecanismo discursivo mediante el cual determinadas contradicciones materiales son procesadas y reincorporadas al relato de superioridad institucional del país.
+La tan cacareada en los medios excepcionalidad uruguaya puede estudiarse no solamente como una representación colectiva de la nación, sino como un mecanismo discursivo mediante el cual determinadas contradicciones materiales (pais caro, zorritos en el gallinero, deficit fiscal, etc) son negadas primero, luego procesadas y finalmente reincorporadas al relato de superioridad institucional del país, para alivio de los que repiten (aunque no lo crean) este discurso, sobretodo los funcionarios publicos.
 
-Diversos acontecimientos recientes permiten explorar esta hipótesis. El archivo fiscal del caso María Dolores, pese a las irregularidades administrativas señaladas, plantea la cuestión de si la ausencia de responsabilidad penal termina desplazando la discusión sobre la responsabilidad política. En Rincón de Artigas, la construcción de infraestructura energética brasileña evidencia la distancia entre la reivindicación formal de soberanía y la capacidad efectiva de intervenir sobre el territorio.
+Diversos acontecimientos recientes permiten explorar esta hipótesis. El archivo fiscal del caso María Dolores, pese a las irregularidades administrativas señaladas, plantea la cuestión de si la ausencia de responsabilidad penal termina desplazando la discusión sobre la responsabilidad política ("accountability"). En Rincón de Artigas, la construcción de infraestructura energética brasileña evidencia la distancia entre la reivindicación formal de soberanía y la capacidad efectiva de intervenir sobre el territorio ("soberania" e "influencia internacional").
 
-En el ámbito económico, el reconocimiento de un crecimiento insuficiente encuentra un posible contrapeso discursivo en la comparación favorable con los países vecinos. Paralelamente, ante la reunión del Mercosur, algunos comentaristas atribuyen a Uruguay una particular capacidad de mediación sustentada en su reputación democrática e internacional.
+En el ámbito económico, el reconocimiento de un crecimiento insuficiente encuentra un posible contrapeso discursivo en la comparación favorable con los países vecinos. Incluso la fantasia de sostener que el pais va ingresar a acuerdos comerciales y economicos como el TCCP y OCDE. Paralelamente, ante la reunión del Mercosur, algunos comentaristas atribuyen a Uruguay una particular capacidad de mediación sustentada en su reputación democrática e internacional.
 
 En términos de Pierre Bourdieu, estos discursos pueden interpretarse como operaciones de conservación y acumulación de capital simbólico[^1]. Su eficacia no depende necesariamente de negar las contradicciones materiales, sino de establecer las categorías mediante las cuales estas deben ser percibidas y valoradas[^2].
 
