@@ -49,3 +49,9 @@ Meanwhile, Peru's diversification of international partnerships increases its ro
 **The geopolitical irony is that Brazil's attempt to consolidate its influence through infrastructure development may have contributed to creating the conditions for its displacement by extra-regional powers.**
 
 The responsibility should be attributed to the corporations, political actors and institutional arrangements involved, rather than to Brazilian society collectively. Nevertheless, the situation warrants serious reflection within Brazil's foreign-policy establishment.
+
+The resumption of Palo Redondo under a different international institutional arrangement represents a potential stage of reconstruction.
+
+From this perspective, Peru's experience should be evaluated not only through the costs of Lava Jato but also through its capacity to expose corruption, prosecute powerful actors and reorganize strategic development projects.
+
+A political order should be judged not only by its capacity to maintain stability, but also by its capacity to disrupt itself when its institutions have become instruments of particularistic power.
