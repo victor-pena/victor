@@ -1,5 +1,5 @@
 ---
-title: "The Mythology of the Republic in Chile and Uruguay"
+title: "The mythology of the republic in Chile and Uruguay"
 author: "Victor Peña Guillen, PhD"
 date: "December 18, 2026"
 output:
