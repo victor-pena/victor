@@ -40,6 +40,16 @@ La respuesta del gobierno de Kast deberá evaluarse por su capacidad para detene
 
 **La autonomía del Estado no se mide únicamente por la estabilidad de sus instituciones, sino por su capacidad efectiva para imponer el interés público frente a los intereses económicos dominantes.**
 
+### La institucionalización de la no decisión
+
+La crisis de Los Bronces adquiere una dimensión adicional al considerar la prolongada tramitación de la Ley de Protección de Glaciares (Boletín N.º 11.876-12), ingresada al Congreso chileno en julio de 2018 y todavía pendiente de aprobación en diciembre de 2026. La controversia sobre la protección de los glaciares de roca y los ambientes periglaciares enfrenta la seguridad hídrica de la población con los intereses económicos asociados a la explotación minera.
+
+Desde la perspectiva de Bachrach y Baratz (1962), el poder no se ejerce únicamente mediante decisiones, sino también mediante la capacidad de impedir que determinadas decisiones se materialicen. La prolongación de los procedimientos legislativos y administrativos puede constituir, por tanto, una modalidad de ejercicio del poder estructural.
+
+Mientras la contaminación del Mapocho obliga al gobierno de Kast a adoptar medidas de emergencia, la protección preventiva de las reservas hídricas cordilleranas permanece sometida a una prolongada negociación política.
+
+La hipótesis es que el control del tiempo institucional permite reproducir determinados intereses económicos sin necesidad de alterar formalmente el Estado de derecho. La institucionalización del incumplimiento encuentra así su correlato legislativo en la institucionalización de la no decisión.
+
 ### Referencias
 
 - Hidalgo, M., Yanes-Rojas, A., Baeza, J., Fierro-Torres, M., Jara-Iñiguez, I., & López-Mera, S. (2026). State capture in Latin America: A new measurement proposal and evidence (2012–2024). *Governance*. https://doi.org/10.1111/gove.70167
@@ -50,3 +60,7 @@ La respuesta del gobierno de Kast deberá evaluarse por su capacidad para detene
 - Reuters. (2026, 23 de diciembre). [Anglo American CEO appears before prosecutors in Chile over Los Bronces spills](https://www.reuters.com/world/anglo-american-ceo-testifies-chile-over-los-bronces-spills-2026-12-23/).
 - Ministerio de Salud de Chile. (2026, 22 de diciembre). Ministra Chomali reitera que el agua potable de la RM es segura para el consumo, al igual que los alimentos, pese a la emergencia ambiental en el Mapocho.
 - Naciones Unidas. (2026, 22 de diciembre). Environmental emergency – Los Bronces Mine, Chile. Situation Report N.º 1.
+- Bachrach, P., & Baratz, M. S. (1962). Two faces of power. *American Political Science Review, 56*(4), 947–952. https://doi.org/10.2307/1952796
+- Congreso Nacional de Chile. (2018). Proyecto de Ley de Protección de Glaciares. Boletín N.º 11.876-12.
+- Cámara de Diputadas y Diputados de Chile. (2026, 22 de diciembre). [Resolución N.º 316](https://www.camara.cl/legislacion/sala_sesiones/votacion_detalle.aspx?prmIdVotacion=92127).
+- Última Prensa. (2026, diciembre). [39 años de advertencias ignoradas: el prontuario de Anglo American sobre el agua de Santiago que el Estado, gobiernos y el Congreso dejaron crecer](https://ultimaprensa.cl/p/39-anos-advertencias-ignoradas-anglo-american-agua-santiago).
