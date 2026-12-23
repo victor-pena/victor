@@ -10,7 +10,7 @@ La crisis ambiental de la mina Los Bronces, operada por Anglo American, constitu
 
 Desde el 25 de noviembre, sucesivas descargas de aguas mineras con elevadas concentraciones de metales han afectado al estero San Francisco y al río Mapocho, comprometiendo el funcionamiento de plantas potabilizadoras, la actividad agrícola y los ecosistemas acuáticos. Mientras las autoridades garantizan la seguridad del agua potable distribuida, persiste la incertidumbre sobre la evolución de la emergencia ambiental.
 
-## La permeabilidad entre el Estado y el poder corporativo
+### La permeabilidad entre el Estado y el poder corporativo
 
 La crisis adquirió una nueva dimensión política el 23 de diciembre, cuando Duncan Wanblad, CEO global de Anglo American, compareció ante la Fiscalía en calidad de imputado, acompañado por Cristián Muga, presidente del directorio de la Empresa Nacional del Petróleo (ENAP), quien participó en su defensa jurídica.
 
@@ -20,7 +20,7 @@ La revelación obligó al mandatario a solicitar su renuncia, al considerar inco
 
 La paradoja institucional resulta significativa: mientras distintos organismos estatales investigaban las responsabilidades de Anglo American y procuraban contener los daños ambientales, el presidente del directorio de una empresa pública participaba en la defensa jurídica del máximo ejecutivo de la corporación investigada.
 
-## Veintiún años de incumplimiento
+### Veintiún años de incumplimiento
 
 Una investigación de Radio Bío Bío revela que Anglo American lleva 21 años sin implementar una solución definitiva al drenaje ácido del depósito Donoso, ubicado en la vecina cuenca del río Blanco.
 
@@ -30,7 +30,7 @@ La hipótesis central es que **los órdenes políticos altamente institucionaliz
 
 Desde la perspectiva del poder estructural de Lindblom (1977), la importancia económica de las grandes corporaciones les confiere una posición privilegiada de negociación frente al Estado y la sociedad.
 
-## Los límites de la autonomía estatal
+### Los límites de la autonomía estatal
 
 Ambos acontecimientos —la prolongación del incumplimiento ambiental y la superposición de responsabilidades públicas e intereses profesionales privados— permiten cuestionar las mediciones convencionales de captura estatal (Hidalgo et al., 2026).
 
@@ -50,7 +50,7 @@ Mientras la contaminación del Mapocho obliga al gobierno de Kast a adoptar medi
 
 La hipótesis es que el control del tiempo institucional permite reproducir determinados intereses económicos sin necesidad de alterar formalmente el Estado de derecho. La institucionalización del incumplimiento encuentra así su correlato legislativo en la institucionalización de la no decisión.
 
-### Referencias
+#### Referencias
 
 - Hidalgo, M., Yanes-Rojas, A., Baeza, J., Fierro-Torres, M., Jara-Iñiguez, I., & López-Mera, S. (2026). State capture in Latin America: A new measurement proposal and evidence (2012–2024). *Governance*. https://doi.org/10.1111/gove.70167
 - Lindblom, C. E. (1977). *Politics and markets: The world's political-economic systems*. Basic Books.
